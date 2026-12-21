@@ -1,6 +1,6 @@
-# CodeAlpha Hangman
+# Hangman
 
-A simple text-based Hangman game written in Python for my CodeAlpha Python Programming Internship (Task 1).
+A simple text-based Hangman game written in Python.
 
 ## How it works
 - The computer picks a random word from 5 words and shows a clue for it

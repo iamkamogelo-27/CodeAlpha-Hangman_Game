@@ -1,4 +1,4 @@
-# CodeAlpha Task 1: Hangman Game
+# Hangman Game
 # The computer picks a secret word and you guess it one letter at a time.
 # Each word comes with a clue. You lose after 6 wrong guesses.
 # After each round you can play again or quit.
